@@ -33,19 +33,22 @@ The output of Instumentation amplifier is given by
 
 
   **CIRCUIT DIAGRAM**
+<img width="1564" height="1600" alt="image" src="https://github.com/user-attachments/assets/b323095b-e5fb-4b25-a6a4-18ab82004b9a" />
 
 
   **MODEL GRAPH:**
+<img width="1408" height="850" alt="image" src="https://github.com/user-attachments/assets/456e8079-d4d0-4796-9295-eb7cc3eea91e" />
 
 
   **TABULATION:**
- 
+ <img width="1408" height="850" alt="image" src="https://github.com/user-attachments/assets/df51399a-9d07-462c-95f5-4cf72c8233fd" />
+
 
 **MODEL CALCULATION:**
+<img width="1384" height="1600" alt="image" src="https://github.com/user-attachments/assets/f6fb9d46-3415-44bb-84f4-e8b074f5e6f2" />
 
 
 
 **RESULT:**
 Thus a Instrumentation Amplifier was implemented using op-amp IC 741.
  
-
